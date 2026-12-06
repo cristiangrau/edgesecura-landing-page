@@ -2,19 +2,19 @@
 const pillars = [
   {
     title: "Tenant isolation",
-    body: "Each customer's data sits in its own logically isolated environment. No shared records between tenants.",
+    body: "Each customer's data lives in its own database schema, and every user request is scoped to the signed-in tenant.",
   },
   {
     title: "Encryption",
-    body: "Encrypted in transit and at rest with industry-standard ciphers. Customer-controlled keys on supported plans.",
+    body: "All traffic is encrypted with TLS. Stored credentials, such as SSO client secrets and SMTP passwords, are encrypted at rest.",
   },
   {
     title: "Auditability",
-    body: "Every privileged action is captured as a structured, tamper-evident event you can export to your SIEM.",
+    body: "Audit events are hash-chained and the application cannot edit or delete them. Verify the chain from the console at any time.",
   },
   {
-    title: "Least privilege",
-    body: "Internal access is least-privilege by default and re-scoped to the calling tenant on every request.",
+    title: "Authentication",
+    body: "Authenticator-app MFA with recovery codes, enforceable per tenant. Single sign-on over OIDC or SAML, and a session length you control.",
   },
 ];
 ---
@@ -22,7 +22,7 @@ const pillars = [
   <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
     <p class="text-xs uppercase tracking-[0.18em] text-ink-300 mb-4">Security & compliance</p>
     <h2 class="text-3xl md:text-4xl font-semibold max-w-3xl leading-tight">
-      Built to pass the audit it helps you run.
+      Security you can show an auditor.
     </h2>
 
     <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-px bg-paper-300 border border-paper-300 rounded-lg overflow-hidden">

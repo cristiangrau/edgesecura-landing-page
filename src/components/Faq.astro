@@ -2,19 +2,19 @@
 const faqs = [
   {
     q: "How is this different from a traditional IGA suite?",
-    a: "Traditional IGA was built around the employee record. EdgeSecura is purpose-built for the identities your HRIS does not own — contractors, partners, vendors, and machine-to-machine identities — and integrates with your existing IGA where one is in place.",
+    a: "Traditional IGA was built around the employee record. EdgeSecura is built for the identities your HRIS does not own — contractors, partners, vendors, and guests. If you already run an IGA, it can manage EdgeSecura users and role assignments through the REST API.",
   },
   {
     q: "Do you replace our identity provider?",
-    a: "No. EdgeSecura sits above your identity provider and SaaS catalog. Your existing IdP remains the source of truth for authentication; we govern provisioning and lifecycle.",
+    a: "No. Your team signs in through your identity provider over OIDC or SAML. EdgeSecura does not create accounts in your directory; it keeps the external-identity record and runs the processes around it. External users sign in to their own portal.",
   },
   {
-    q: "How do you handle SoD and certification campaigns?",
-    a: "Workflows run on a durable engine, so multi-step approvals and quarterly reviews are first-class. Every decision and signer is recorded.",
+    q: "How do approvals work?",
+    a: "Approvals are workflow steps: one or several approvers, deadlines, escalation, and auto-approval rules. Every decision records who made it and when.",
   },
   {
     q: "What does deployment look like?",
-    a: "Most customers are in production inside two weeks: directory bridge, two pilot workflows, and a first certification cycle. Full rollout is staged from there.",
+    a: "EdgeSecura is hosted for you. Setup is configuration, not code: create a portal, connect single sign-on, and build your first onboarding workflow.",
   },
 ];
 ---

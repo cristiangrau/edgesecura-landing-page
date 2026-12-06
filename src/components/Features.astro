@@ -4,33 +4,33 @@ import Icon from "./Icon.astro";
 const features = [
   {
     icon: "lifecycle",
-    title: "Lifecycle automation",
-    body: "Visual workflow builder turns contract-start, role-change, and end-of-engagement into deterministic, auditable runs.",
-  },
-  {
-    icon: "zero-trust",
-    title: "Zero-trust by default",
-    body: "Every access decision is policy-evaluated at request time. No standing privileges, no perpetual sessions.",
-  },
-  {
-    icon: "audit",
-    title: "Audit-ready by design",
-    body: "Every action — provision, certify, deny, revoke — is captured as a structured event with actor, target, and reason.",
+    title: "External identity records",
+    body: "Each person has a profile with your own custom fields and one or more engagements — type, sponsor, start and end dates, status. Engagements past their end date are marked expired automatically.",
   },
   {
     icon: "workflow",
-    title: "Workflow engine",
-    body: "Durable execution engine. Long-running approvals, scheduled reviews, and retries survive restarts and outages.",
+    title: "Visual workflow builder",
+    body: "Build onboarding, approval, and offboarding flows by drag and drop: forms, single and multi-approver steps with deadlines and escalation, emails, Slack and Teams messages, and HTTP calls to your other systems.",
   },
   {
     icon: "integrations",
-    title: "Directory and SaaS integrations",
-    body: "Bridge to your identity provider and the SaaS catalog your contractors already touch.",
+    title: "Durable workflow engine",
+    body: "Long-running approvals, waits, and scheduled runs survive restarts and outages. Failed steps are retried automatically.",
+  },
+  {
+    icon: "zero-trust",
+    title: "Access control",
+    body: "Role-based permissions with data scopes, single sign-on through your identity provider (OIDC or SAML), enforceable MFA, and sensitive fields masked from anyone not allowed to see them.",
+  },
+  {
+    icon: "audit",
+    title: "Tamper-evident audit log",
+    body: "Sign-ins, MFA events, and changes to records, roles, and settings are recorded with actor and target in a hash-chained log you can verify at any time.",
   },
   {
     icon: "compliance",
-    title: "Compliance reports",
-    body: "Generate access reviews and offboarding proofs on demand. Export in the format your auditor asks for.",
+    title: "Reports",
+    body: "Saved queries across users, external identities, engagements, and roles. Preview live, export to CSV, Excel, or PDF, or run them on a schedule.",
   },
 ] as const;
 ---
@@ -38,7 +38,7 @@ const features = [
   <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
     <p class="text-xs uppercase tracking-[0.18em] text-ink-300 mb-4">Product</p>
     <h2 class="text-3xl md:text-4xl font-semibold max-w-3xl leading-tight">
-      One control plane for every non-employee identity.
+      One place for every non-employee identity.
     </h2>
 
     <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-paper-300 border border-paper-300 rounded-lg overflow-hidden">

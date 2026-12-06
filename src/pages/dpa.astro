@@ -35,10 +35,9 @@ import LegalLayout from "../layouts/LegalLayout.astro";
   <h2>4. Security measures</h2>
   <ul>
     <li>Logical tenant isolation in the primary data store.</li>
-    <li>Encryption in transit and at rest using industry-standard ciphers; customer-managed keys on Growth and above.</li>
-    <li>Least-privilege access controls and quarterly access reviews of EdgeSecura personnel.</li>
+    <li>Encryption in transit (TLS); stored credentials such as SSO client secrets and SMTP passwords encrypted at rest.</li>
+    <li>Role-based access controls and multi-factor authentication for user accounts.</li>
     <li>Tamper-evident audit log of administrative actions.</li>
-    <li>Annual third-party penetration testing.</li>
   </ul>
 
   <h2>5. International transfers</h2>
