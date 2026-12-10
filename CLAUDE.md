@@ -71,7 +71,8 @@ src/
 │   ├── preview.astro       # Full landing composition (uses Layout)
 │   ├── privacy.astro       # Privacy Policy placeholder (LegalLayout)
 │   ├── terms.astro         # Terms of Service placeholder (LegalLayout)
-│   └── dpa.astro           # Data Processing Agreement placeholder (LegalLayout)
+│   ├── dpa.astro           # Data Processing Agreement placeholder (LegalLayout)
+│   └── subprocessors.astro # Sub-processor list referenced by the DPA (LegalLayout)
 └── styles/
     └── global.css          # Tailwind import + @theme tokens (navy) + @layer base
 
@@ -175,7 +176,7 @@ The single light slab in `HowItWorks` is intentional — it breaks the run of da
 
 1. **Speak capabilities + outcomes, not components + protocols.** "Encrypted at rest" yes, internal cipher and storage details no. "Durable execution engine" yes, queue-product brand name no. Architecture-level details belong in `CLAUDE.md` files inside the product repos, not on a buyer-facing page.
 
-2. **No third-party brand names.** Do not reference identity providers, IGA suites, hosting providers, queue or workflow products, or design-language inspirations by name. If a claim needs to mention an integration partner, use a category descriptor — "your identity provider", "major directories", "the SaaS catalog you already run" — never the specific vendor. The same rule applies to README, CLAUDE, and any other docs in this repo.
+2. **No third-party brand names.** Exception: `/subprocessors` must name each sub-processor (GDPR Art. 28 disclosure). Do not reference identity providers, IGA suites, hosting providers, queue or workflow products, or design-language inspirations by name. If a claim needs to mention an integration partner, use a category descriptor — "your identity provider", "major directories", "the SaaS catalog you already run" — never the specific vendor. The same rule applies to README, CLAUDE, and any other docs in this repo.
 
 3. **No internal infra leaks.** Don't mention specific databases, queue products, frameworks, or implementation details that live inside the EdgeSecura backends. Stay at the capability level (e.g. "durable execution", "logical tenant isolation", "encrypted at rest").
 
@@ -224,7 +225,7 @@ The build output (`dist/`) is fully static. Three reasonable hosts:
 - [ ] Replace `[Jurisdiction]` in Terms § 8.
 - [ ] Have counsel review `privacy.astro`, `terms.astro`, `dpa.astro`. They are placeholders today.
 - [ ] Mailto CTAs (`hello@`, `demo@`, `sales@`, `privacy@`, `legal@`) — provision real inboxes or wire to a form.
-- [ ] Add `/contact`, `/about`, `/subprocessors` pages — referenced from footer + DPA, currently 404.
+- [ ] Add `/contact`, `/about` pages — referenced from footer, currently 404.
 - [ ] Restore `/preview` (or its replacement), `/privacy`, `/terms`, `/dpa` to `.pa11yci.json` and fix any contrast failures.
 - [ ] Add a sitemap (`@astrojs/sitemap` integration) and a `robots.txt`.
 - [ ] Wire up analytics + a privacy-respecting cookie/consent banner if the analytics tool requires it.
